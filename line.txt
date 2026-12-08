@@ -1,0 +1,1 @@
+I renamed every variable to data2 so onboarding only requires learning one name; senior developers distinguish them by pointing harder.
